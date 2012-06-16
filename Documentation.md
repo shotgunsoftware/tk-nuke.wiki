@@ -26,17 +26,6 @@ The Nuke Engine is light weight and straight forward and provides the following 
     
 
 
-### Choosing the environment
-
-Like all engines, a hook that figures out what environment to use will need to be created.
-Basically, when Tank starts up the engine, it will determine the current Context, pass this context
-to the environment hook. The hook then needs to return the name of the environment to use, or `None`
-if there is no relevant environment (for example if you have opened a file in your home folder).
-
-This means that it is possible to have different environment for example for asset workflows and 
-shot workflows. 
-
-
 # Information for App Developers
 
 
@@ -65,19 +54,20 @@ queue in order to enhance the user experience.
 
 The following code illustrates how the queue can be used:
 
-    :::python
-    def progress_test(sleep_time, progress_callback):
-        # dummy process that sleeps and then reports progress
-        for x in range(100):
-            time.sleep(sleep_time)
-            progress_callback(x)
+```python    
+def progress_test(sleep_time, progress_callback):
+    # dummy process that sleeps and then reports progress
+    for x in range(100):
+        time.sleep(sleep_time)
+        progress_callback(x)
+
+# put some stuff on the queue
+app.engine.add_to_queue("Fast sleeper", progress_test, {"sleep_time": 0.01})
+app.engine.add_to_queue("Slow sleeper", progress_test, {"sleep_time": 0.05})
     
-    # put some stuff on the queue
-    app.engine.add_to_queue("Fast sleeper", progress_test, {"sleep_time": 0.01})
-    app.engine.add_to_queue("Slow sleeper", progress_test, {"sleep_time": 0.05})
-    
-    # and execute the queue - this call is blocking until the queue is empty
-    app.engine.execute_queue()    
+# and execute the queue - this call is blocking until the queue is empty
+app.engine.execute_queue()    
+```
 
 This would result in the following output in Nuke:
 
