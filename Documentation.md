@@ -1,34 +1,30 @@
 
 The Nuke engine contains a standard platform for integrating Tank Apps into Nuke.
-The Nuke Engine is light weight and straight forward and provides the following functionality:
+The Nuke Engine is light weight and straight forward and adds a bunch of new things to Nuke.
 
-* It creates a **Tank Menu** in Nuke on which various items are displayed
+It creates a **Tank Menu** in Nuke on which various items are displayed:
 
 <center>
 ![Tank Menu](images/menu.png) 
 </center>
 
-* It creates a **Tank Node Menu** in Nuke on which various items are displayed
+It creates a **Tank Node Menu** in Nuke on which various items are displayed:
 
 <center>
 ![Tank Menu](images/nodes_menu.png) 
 </center>
 
-* It adds shortcuts to the file dialogs
+It adds Tank shortcuts to the file dialogs which makes it easy to jump to various
+file system locations:
 
 <center>
 ![Tank Menu](images/favourites.png) 
 </center>
 
     
-* The engine also hooks up with the standard Nuke logging and debug, info, warning and error 
-  messages can be seen in the Nuke command window.
-    
 
 
 # Information for App Developers
-
-
     
 
 ## Apps with custom gizmos
