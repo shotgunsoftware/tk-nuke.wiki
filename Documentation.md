@@ -1,6 +1,6 @@
 
 The Nuke engine contains a standard platform for integrating Tank Apps into Nuke.
-The Nuke Engine is light weight and straight forward and adds a bunch of new things to Nuke.
+It is light weight and straight forward and adds a bunch of new things to Nuke.
 
 It creates a **Tank Menu** in Nuke on which various items are displayed:
 
@@ -26,6 +26,10 @@ file system locations:
 
 # Information for App Developers
     
+## Context Tracking
+
+The Nuke Engine will switch context automatically when files are loaded. Whenever a 
+file is loaded, the engine will look at the file, try and resolve a context from it. 
 
 ## Apps with custom gizmos
 
