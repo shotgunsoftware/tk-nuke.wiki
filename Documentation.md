@@ -45,6 +45,56 @@ You can then easily access your gizmo via the create node functionality:
 
 * `nuke.createNode("WriteTank")`
 
+**Warning!!** Please note that while the use of gizmos may be convenient, it is typically NOT 
+the right solution if you want to create nodes that persist in a scene. The reason for this is
+because as soon as you have put a gizmo in the scene, you have introduced a dependency between
+that scene and the gizmo code. Not only will you need to load Tank every time you load the scene,
+but you also need to carefully manage your code so that any updates to the code does not break
+old gizmos being used in scenes.
+
+## Apps Creating Nodes
+
+Apps that create custom nuke nodes need to be carefully crafted. We recommend not using gizmos
+since these require a dependency between the scene and the gizmo code. Instead, save your custom 
+nodes as a nuke file and import them into the scene:
+
+```python
+    group_node_script = os.path.join(self.disk_location, "resources", "my_group_node.nk")
+    group_node = nuke.nodePaste(group_node_script)
+```
+
+Any code calling the node from within the app can just use the instance returned.
+
+Any code needing to call the app from inside the group should do so carefully so that the code
+is backwards compatible. We recommend the following approach:
+
+At app startup, register app handle as part of the nuke namespace:
+
+```python
+    def init_app(self):
+
+        nuke.tk_nuke_nameofmyapp = self
+```
+
+If you for example have a button on your group node and want to call some tank app code, 
+try to gracefully fail if Tank cannot be found. The below code is code that is associated
+with a python button knob that belongs to the group node that the app can create:
+
+```python
+# have to gracefully support the case when 
+# tank is not in the system at all!
+import nuke
+try:
+  app = nuke.tk_nuke_nameofmyapp
+  app.do_something_v1(nuke.thisNode())
+except:
+  nuke.warning("Could not do XYZ! Most likely Tank is not currently active.")
+```
+
+If you make changes to the app behaviour, just keep versioning up the version 
+number on the app callback and that way your app code can support both the new
+and the old behaviour.
+
 
 ## Queue Implementation
 
