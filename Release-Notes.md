@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.0
+New UI and improved menu layouts.
+
+(Requires Tank v0.10.8)
+* New context UI with information about apps and environments.
+* Improved menu with an option to add favourites.
+
+
 # v0.1.1
 The nuke engine now works with project only contexts.
 
