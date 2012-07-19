@@ -3,6 +3,12 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.1
+Bug fixes.
+
+* Fixed a bug where multi selection would fail when item was substracted from the selected set.
+* Better handling of window destruction in pyside
+
 # v0.2.0
 New UI and improved menu layouts.
 
