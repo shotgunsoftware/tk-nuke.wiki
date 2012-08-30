@@ -3,6 +3,13 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.2
+UI tweaks and bug fixes.
+
+* Widget library is now pyside/pyqt4 agnostic
+* Added icon support for all nuke menu items.
+* Tweaks to menu handling. 
+
 # v0.2.1
 Bug fixes.
 
@@ -31,6 +38,5 @@ Minor bug fixes.
 
 # v0.0.1
 Initial release to the App Store.
-
 
 
