@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.7
+Fixed a number of bugs
+
+*Details:*
+* Fixed issued with gizmo UNC paths on windows
+* Fixed issues with the queue API being unstable
+* Deprecated the queue API as part of v0.12.5 compliance
+* added a has_ui property that reports when Nuke is running in batch mode
+
 # v0.2.6
 Misc bug fixes
 
@@ -44,5 +53,7 @@ Minor bug fixes.
 
 # v0.0.1
 Initial release to the App Store.
+
+
 
 
