@@ -13,7 +13,7 @@ It creates a **Shotgun Node Menu** in Nuke on which various items are displayed:
 ![Tank Menu](images/nodes_menu.png) 
 </center>
 
-It adds Tank shortcuts to the file dialogs which makes it easy to jump to various
+It adds Shotgun shortcuts to the file dialogs which makes it easy to jump to various
 file system locations:
 
 <center>
@@ -75,7 +75,7 @@ At app startup, register app handle as part of the nuke namespace:
         nuke.tk_nuke_nameofmyapp = self
 ```
 
-If you for example have a button on your group node and want to call some tank app code, 
+If you for example have a button on your group node and want to call some shotgun app code, 
 try to gracefully fail if Tank cannot be found. The below code is code that is associated
 with a python button knob that belongs to the group node that the app can create:
 
