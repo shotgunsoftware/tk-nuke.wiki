@@ -1,13 +1,13 @@
-The Nuke engine contains a standard platform for integrating Tank Apps into Nuke.
+The Nuke engine contains a standard platform for integrating Shotgun Apps into Nuke.
 It is light weight and straight forward and adds a bunch of new things to Nuke.
 
-It creates a **Tank Menu** in Nuke on which various items are displayed:
+It creates a **Shotgun Menu** in Nuke on which various items are displayed:
 
 <center>
 ![Tank Menu](images/menu.png) 
 </center>
 
-It creates a **Tank Node Menu** in Nuke on which various items are displayed:
+It creates a **Shotgun Node Menu** in Nuke on which various items are displayed:
 
 <center>
 ![Tank Menu](images/nodes_menu.png) 
