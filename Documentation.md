@@ -81,7 +81,7 @@ with a python button knob that belongs to the group node that the app can create
 
 ```python
 # have to gracefully support the case when 
-# tank is not in the system at all!
+# sgtk is not in the system at all!
 import nuke
 try:
   app = nuke.tk_nuke_nameofmyapp
