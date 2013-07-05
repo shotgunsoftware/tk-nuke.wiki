@@ -47,7 +47,7 @@ You can then easily access your gizmo via the create node functionality:
 **Warning!!** Please note that while the use of gizmos may be convenient, it is typically NOT 
 the right solution if you want to create nodes that persist in a scene. The reason for this is
 because as soon as you have put a gizmo in the scene, you have introduced a dependency between
-that scene and the gizmo code. Not only will you need to load Sgtk every time you load the scene,
+that scene and the gizmo code. Not only will you need to load the Shotgun Toolkit every time you load the scene,
 but you also need to carefully manage your code so that any updates to the code does not break
 old gizmos being used in scenes.
 
@@ -76,8 +76,8 @@ At app startup, register app handle as part of the nuke namespace:
 ```
 
 If you for example have a button on your group node and want to call some Shotgun app code, 
-try to gracefully fail if Sgtk cannot be found. The below code is code that is associated
-with a python button knob that belongs to the group node that the app can create:
+try to gracefully fail if the Shotgun Toolkit cannot be found. The below code is code that 
+is associated with a python button knob that belongs to the group node that the app can create:
 
 ```python
 # have to gracefully support the case when 
