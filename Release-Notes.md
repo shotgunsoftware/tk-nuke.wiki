@@ -3,6 +3,9 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.14
+Fixed a bug in the menu generation which would cause Nuke 7.x to crash on Linux when the engine was destroyed.
+
 # v0.2.13
 Added a version warning for currently unsupported versions of Nuke to the engine startup
 
@@ -71,6 +74,8 @@ Minor bug fixes.
 
 # v0.0.1
 Initial release to the App Store.
+
+
 
 
 
