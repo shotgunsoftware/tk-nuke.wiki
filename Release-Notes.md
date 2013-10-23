@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.16
+Fixes crash on exit in Nuke 7
+
+*Details:*
+Remove main window parenting for Nuke 7 to avoid a crash
+on exit where the PySide Shiboken cleanup is happening after
+the python interpreter has been shut down.
+
 # v0.2.15
 Minor adjustments to how the menu items are sorted.
 
@@ -77,6 +85,8 @@ Minor bug fixes.
 
 # v0.0.1
 Initial release to the App Store.
+
+
 
 
 
