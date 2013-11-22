@@ -3,6 +3,9 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.17
+Errors emitted via the log_error() method are no longer shown via UI popups but just registered with the error log.
+
 # v0.2.16
 Fixes crash on exit in Nuke 7
 
@@ -85,6 +88,8 @@ Minor bug fixes.
 
 # v0.0.1
 Initial release to the App Store.
+
+
 
 
 
