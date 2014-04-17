@@ -4,11 +4,11 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v0.2.20
-Added a setting to control the compatibility warning dialog that gets shown for untested versions of Nuke
+Added a setting to control the compatibility warning dialog that gets shown for untested versions of Nuke.
 
 *Details:*
-- The setting allows you to set the minimum major version of Nuke that the dialog will get displayed for. 
-- If you need to disable the warning dialog for an untested version of Nuke, it is recommended that you set this to it's major version (e.g. 8 if using Nuke 8.0v4).
+- The `compatibility_dialog_min_version` setting allows you to set the minimum major version of Nuke that the dialog will get displayed for. 
+- If you need to disable the warning dialog for an untested version of Nuke, it is recommended that you set this to the next major version (e.g. 9 if you are using Nuke 8.0v4).
 
 # v0.2.19
 Fixed an issue with the error reporting which would cause it to fail when in non-ui mode.
