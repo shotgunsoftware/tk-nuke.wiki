@@ -3,6 +3,13 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.20
+Added a setting to control the compatibility warning dialog that gets shown for untested versions of Nuke
+
+*Details:*
+- The setting allows you to set the minimum major version of Nuke that the dialog will get displayed for. 
+- If you need to disable the warning dialog for an untested version of Nuke, it is recommended that you set this to it's major version (e.g. 8 if using Nuke 8.0v4).
+
 # v0.2.19
 Fixed an issue with the error reporting which would cause it to fail when in non-ui mode.
 
@@ -97,6 +104,8 @@ Minor bug fixes.
 
 # v0.0.1
 Initial release to the App Store.
+
+
 
 
 
