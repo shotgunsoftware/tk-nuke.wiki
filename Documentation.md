@@ -20,6 +20,7 @@ file system locations:
 ![Tank Menu](images/favourites.png) 
 </center>
 
+You can add your own shortcuts based on template paths in your current environment with the `favourite_directories` setting. The "Shotgun Current Project" favourite is added automatically for each root defined. You can customize the name with the `project_favourite_name` setting, or disable these favourites by setting the value to an empty string `''`
     
 
 
