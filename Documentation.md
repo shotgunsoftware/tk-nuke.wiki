@@ -21,7 +21,11 @@ file system locations:
 </center>
 
 You can add your own shortcuts based on template paths in your current environment with the `favourite_directories` setting. The "Shotgun Current Project" favourite is added automatically for each root defined. You can customize the name with the `project_favourite_name` setting, or disable these favourites by setting the value to an empty string `''`
-    
+
+
+***
+
+_Note: There is currently a bug in Nuke 8.0 running specifically on CentOS 6.5 that causes Nuke to crash when running Toolkit. Other versions of CentOS are unaffected. The Foundry is aware of this issue (bug 43766). If you are running into this, please contact us so we can try and help you workaround it until it is resolved in a future update of Nuke._
 
 
 # Information for App Developers
