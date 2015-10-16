@@ -6,6 +6,8 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.4.0
 Adds Hiero 9.0 support.
 
+*Details:*
+
 Hiero 9.0 support has been added to the Nuke engine. This allows for a single engine
 to be used for multiple modes of Nuke.
 
