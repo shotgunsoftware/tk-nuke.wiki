@@ -11,7 +11,8 @@ Adds Hiero 9.0 support.
 Hiero 9.0 support has been added to the Nuke engine. This allows for a single engine
 to be used for multiple modes of Nuke. Also, until full Nuke Studio support is added,
 the engine will treat it as if it were Hiero, allowing Hiero menus and apps to be used
-from Nuke Studio.
+from Nuke Studio. Instructions on how to upgrade to using the new tk-nuke engine with
+Hiero 9.0, please see [this knowledge base article](https://support.shotgunsoftware.com/entries/97955048-How-to-upgrade-to-using-the-tk-nuke-engine-for-Hiero-Nuke-and-Nuke-Studio).
 
 # v0.3.3
 **2015-Sep-18**
@@ -155,7 +156,6 @@ Minor bug fixes.
 
 # v0.0.1
 Initial release to the App Store.
-
 
 
 
