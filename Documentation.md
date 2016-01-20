@@ -1,4 +1,4 @@
-The Nuke engine contains a standard platform for integrating Shotgun Apps into Nuke.
+The Shotgun engine for Nuke contains a standard platform for integrating Shotgun Apps into Nuke.
 It is light weight and straight forward and adds a bunch of new things to Nuke.
 
 It creates a **Shotgun Menu** in Nuke on which various items are displayed:
@@ -32,13 +32,13 @@ _Note: There is currently a bug in Nuke 8.0 running specifically on CentOS 6.5 t
     
 ## Context Tracking
 
-The Nuke Engine will switch context automatically when files are loaded. Whenever a 
+The Shotgun engine for Nuke will switch context automatically when files are loaded. Whenever a 
 file is loaded, the engine will look at the file, try and resolve a context from it. 
 
 ## Apps with custom gizmos
 
-The Nuke engine makes it easy to handle custom gizmos. If you are writing an app which uses 
-custom gizmos, you can just drop them into a folder called **gizmos** and the nuke engine
+The Shotgun engine for Nuke makes it easy to handle custom gizmos. If you are writing an app which uses 
+custom gizmos, you can just drop them into a folder called **gizmos** and the engine
 will automatically add that location to the nuke path:
 
 <center>
