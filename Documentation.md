@@ -1,4 +1,4 @@
-The Shotgun engine for Nuke contains a standard platform for integrating Shotgun Apps into Nuke.
+The Shotgun engine for Nuke contains a standard platform for integrating Shotgun Apps into Nuke, Nuke Studio, and Hiero.
 It is light weight and straight forward and adds a bunch of new things to Nuke.
 
 It creates a **Shotgun Menu** in Nuke on which various items are displayed:
