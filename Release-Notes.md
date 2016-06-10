@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.6.2
+**2016-Jun-09**
+
+Panel apps launch as dialogs when running in Hiero mode.
+
+*Details:*
+
+Hiero doesn't support embedding panels into its main window the way that Nuke and Nuke Studio do. As such, we redirect panel requests to show as dialogs to remain compatible.
+
 # v0.6.1
 **2016-May-11**
 
