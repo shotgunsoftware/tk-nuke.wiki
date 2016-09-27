@@ -100,3 +100,256 @@ number on the app callback and that way your app code can support both the new
 and the old behaviour.
 
 
+
+# Using the Shotgun Engine for Nuke within Hiero
+
+The Shotgun engine for Nuke is also used for Shotgun-aware integrations running within Hiero.
+
+It allows you to place shotgun App actions in several places in the application,
+both in a specific Shotgun menu on the main menu bar and in the various right
+click context menus that you find in the different Hiero panels.
+
+<center>
+<img src='images/hiero/menus.png' class='drop-shadow'>
+</center>
+
+## How to Configure Hiero Menus
+
+Because Hiero has several different menus, there are more options to configure where
+menu items go than in for example Maya or Nuke. For example, the Shotgun engine
+for Nuke's hiero workflow configuration may look like this:
+
+```yaml
+
+  tk-hiero:
+    location: {name: tk-nuke, type: app_store, version: v0.6.9}
+    debug_logging: false
+
+    timeline_context_menu:
+    - {app_instance: tk-hiero-openinshotgun, keep_in_menu: false, name: Open in Shotgun, requires_selection: true}
+
+    spreadsheet_context_menu:
+    - {app_instance: tk-hiero-openinshotgun, keep_in_menu: false, name: Open in Shotgun, requires_selection: true}
+
+    bin_context_menu:
+    - {app_instance: tk-multi-workfiles, keep_in_menu: false, name: "Shotgun Save As...", requires_selection: true}
+    - {app_instance: tk-multi-workfiles, keep_in_menu: false, name: "Version up Current Scene...", requires_selection: true}
+    - {app_instance: tk-multi-snapshot, keep_in_menu: false, name: "Snapshot...", requires_selection: true}
+    - {app_instance: tk-multi-snapshot, keep_in_menu: false, name: "Snapshot History...", requires_selection: true}
+    - {app_instance: tk-multi-publish, keep_in_menu: false, name: "Publish Project...", requires_selection: true}
+
+    menu_favourites:
+    - {app_instance: tk-multi-workfiles, name: Shotgun File Manager...}
+
+
+```
+
+Most engines have a `menu_favourites` option, a list where you can specify "shortcuts" which are
+put on the main Shotgun menu. In addition to this, the hiero-specific configuration has three special sections:
+
+- `timeline_context_menu` represents the menu you get when you right click on a clip in the
+  time line editor.
+- `spreadsheet_context_menu` represents the menu you get when you right click on a selection of
+  items in the spreadsheet editor.
+- `bin_context_menu` represents the menu you get when you right click on a selection in of items
+  in the bin editor, where you see all the different projects and media.
+
+In order to add items to these menus, just make sure that the `name` field you define in the config
+matches what the App is displaying on its menus.
+
+
+### Apps which require the concept of a current scene
+
+Some Toolkit Apps requires a notion of a default scene or default project. For example, the
+snapshot app knows how to snapshot the current scene. However, unlike Maya or Nuke, Hiero does not
+have a concept of a current scene. Several projects can be opened in Hiero at the same time. Therefore,
+you often need to add special logic in your hooks to help an app (like the snapshot app) to find out
+which project is being clicked on. We show how this works in the following doc sections.
+
+
+## Information for App Developers
+
+Because Hiero does not have the notion of a current project, we have added more powerful tools so
+that Apps can easily find out what is being clicked on inside of Hiero. Therefore, two methods
+have been added to the Shotgun engine for Hiero:
+
+
+### get_menu_selection()
+
+Returns the list of hiero objects selected in the most recent menu click.
+This list may contain items of various types. To see exactly what is being
+returned by which methods, turn on debug logging - this will print out details
+of what is going on.
+
+Examples of objects that are being returned are:
+
+- Selecting a project in the bin view: [hiero.core.Bin](http://docs.thefoundry.co.uk/hiero/10/hieropythondevguide/api/api_core.html#hiero.core.Bin)
+- Selecting an item in a bin view: [hiero.core.BinItem](http://docs.thefoundry.co.uk/hiero/10/hieropythondevguide/api/api_core.html#hiero.core.BinItem)
+- Selecting a track: [hiero.core.TrackItem](http://docs.thefoundry.co.uk/hiero/10/hieropythondevguide/api/api_core.html#hiero.core.TrackItem)
+
+`list` engine_object.get_menu_selection()
+
+**Parameters & Return Value**
+
+* **Returns:** List of Hiero Objects
+
+
+**Example**
+
+Get the objects selected in the most recent click,
+ensure that a single object was selected and that this
+object is a valid hiero project. This can be useful for example if you want to trigger
+save, load or publish operations for a project in hiero.
+
+```python
+# get the menu selection from the engine
+selection = engine_obj.get_menu_selection()
+
+if len(selection) != 1:
+    raise TankError("Please select a single Project!")
+
+if not isinstance(selection[0] , hiero.core.Bin):
+    raise TankError("Please select a Hiero Project!")
+
+project = selection[0].project()
+if project is None:
+    # apparently bins can be without projects (child bins I think)
+    raise TankError("Please select a Hiero Project!")
+```
+
+
+### HieroEngine.get_menu_category()
+
+Returns the UI area where the last menu click took place. This command is less
+likely to be used - you may need it in cases where you have an app command that you want
+to behave differently depending on which menu it was called from.
+
+`area_enum` engine_object.get_menu_category()
+
+**Parameters & Return Value**
+
+Returns one of the following constants:
+
+- `HieroEngine.HIERO_BIN_AREA`
+- `HieroEngine.HIERO_SPREADSHEET_AREA`
+- `HieroEngine.HIERO_TIMELINE_AREA`
+- `None` for unknown or undefined
+
+
+
+### How to configure your hooks to work with Hiero
+
+Multi Apps configured for Hiero will typically need to find out which project was being
+clicked on. For example, the `tk-multi-workfiles` App needs to do a "Shotgun Save As" of a project.
+We therefore add the Tank Save As command to the bin menu in Hiero so that a user can right click
+a project in the bin view and select the *Save As* option.
+
+<center>
+<img src='images/hiero/bin_menu.png' class='drop-shadow'>
+</center>
+
+The engine configuration would look like this:
+
+```yaml
+bin_context_menu:
+- {app_instance: tk-multi-workfiles, keep_in_menu: false, name: "Shotgun Save As...", requires_selection: true}
+
+```
+
+Now, in the app itself, each engine needs to configure a hook which handles scene events such as
+save and load. For an application like Maya or Nuke, this is normally just doing a save, a load etc.
+But for Hiero, we need to start by finding out which project was actually clicked. The hook code
+in our example above would look like this:
+
+```python
+class SceneOperation(Hook):
+    """
+    Hook called to perform an operation with the
+    current scene
+    """
+
+    def execute(self, operation, file_path, context, **kwargs):
+        """
+        Main hook entry point
+
+        :operation: String
+                    Scene operation to perform
+
+        :file_path: String
+                    File path to use if the operation
+                    requires it (e.g. open)
+
+        :context:   Context
+                    The context the file operation is being
+                    performed in.
+
+        :returns:   Depends on operation:
+                    'current_path' - Return the current scene
+                                     file path as a String
+                    'reset'        - True if scene was reset to an empty
+                                     state, otherwise False
+                    all others     - None
+        """
+
+        if operation == "current_path":
+            # return the current script path
+            project = self._get_current_project()
+            curr_path = project.path().replace("/", os.path.sep)
+            return curr_path
+
+        elif operation == "open":
+            # open the specified script
+            hiero.core.openProject(file_path.replace(os.path.sep, "/"))
+
+        elif operation == "save":
+            # save the current script:
+            project = self._get_current_project()
+            project.save()
+
+        elif operation == "save_as":
+            project = self._get_current_project()
+            project.saveAs(file_path.replace(os.path.sep, "/"))
+
+        elif operation == "reset":
+            # do nothing and indicate scene was reset to empty
+            return True
+
+        elif operation == "prepare_new":
+            # add a new project to hiero
+            hiero.core.newProject()
+
+
+    def _get_current_project(self):
+        """
+        Returns the current project based on where in the UI the user clicked
+        """
+
+        # get the menu selection from the engine
+        selection = self.parent.engine.get_menu_selection()
+
+        if len(selection) != 1:
+            raise TankError("Please select a single Project!")
+
+        if not isinstance(selection[0] , hiero.core.Bin):
+            raise TankError("Please select a Hiero Project!")
+
+        project = selection[0].project()
+        if project is None:
+            # apparently bins can be without projects (child bins I think)
+            raise TankError("Please select a Hiero Project!")
+
+        return project
+```
+
+
+
+### Using debug logging to see menu events
+
+If you want to see which objects are returned by Hiero when a certain selection is clicked on,
+just turn on the engine debug mode. In the script editor you get a summary of the objects
+that are selected with each click:
+
+<center>
+<img src='images/hiero/engine_debug.png' class='drop-shadow'>
+</center>
+
