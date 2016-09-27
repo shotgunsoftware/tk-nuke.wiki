@@ -105,7 +105,7 @@ and the old behaviour.
 
 The Shotgun engine for Nuke is also used for Shotgun-aware integrations running within Hiero.
 
-It allows you to place shotgun App actions in several places in the application,
+It allows you to place Shotgun App actions in several places in the application,
 both in a specific Shotgun menu on the main menu bar and in the various right
 click context menus that you find in the different Hiero panels.
 
@@ -116,8 +116,8 @@ click context menus that you find in the different Hiero panels.
 ## How to Configure Hiero Menus
 
 Because Hiero has several different menus, there are more options to configure where
-menu items go than in for example Maya or Nuke. For example, the Shotgun engine
-for Nuke's hiero workflow configuration may look like this:
+menu items go than in Maya or Nuke, for example. The Shotgun engine for Nuke's Hiero workflow
+configuration may look like this:
 
 ```yaml
 
@@ -145,7 +145,7 @@ for Nuke's hiero workflow configuration may look like this:
 ```
 
 Most engines have a `menu_favourites` option, a list where you can specify "shortcuts" which are
-put on the main Shotgun menu. In addition to this, the hiero-specific configuration has three special sections:
+put on the main Shotgun menu. In addition to this, the Hiero-specific configuration has three special sections:
 
 - `timeline_context_menu` represents the menu you get when you right click on a clip in the
   time line editor.
@@ -176,7 +176,7 @@ have been added to the Shotgun engine for Hiero:
 
 ### get_menu_selection()
 
-Returns the list of hiero objects selected in the most recent menu click.
+Returns the list of Hiero objects selected in the most recent menu click.
 This list may contain items of various types. To see exactly what is being
 returned by which methods, turn on debug logging - this will print out details
 of what is going on.
@@ -198,8 +198,8 @@ Examples of objects that are being returned are:
 
 Get the objects selected in the most recent click,
 ensure that a single object was selected and that this
-object is a valid hiero project. This can be useful for example if you want to trigger
-save, load or publish operations for a project in hiero.
+object is a valid Hiero project. This can be useful for example if you want to trigger
+save, load or publish operations for a project in Hiero.
 
 ```python
 # get the menu selection from the engine
