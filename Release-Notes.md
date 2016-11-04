@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.6.10
+**2016-Nov-03**
+
+Wrapped toolkit panel widgets are now accessible via their parent NukePanel objects.
+
 # v0.6.9
 **2016-Aug-09**
 
