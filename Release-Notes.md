@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.6.11
 **2016-Nov-08**
 
-Adds custom equality logic for the Nuke panel wrapper object.
+Adds custom equality logic for the Nuke panel wrapper class.
 
 # v0.6.10
 **2016-Nov-03**
