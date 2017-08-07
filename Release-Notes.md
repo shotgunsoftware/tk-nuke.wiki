@@ -6,6 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 
 # v0.7.3
 **2017-Aug-07**
+
 Fixed a regression in v0.7.0 where pre-existing NUKE_PATH and HIERO_PLUGIN_PATH paths were not respected. The engine would wipe the environment variable paths and add it own custom ones, causing custom init.py and menu.py files not to be run. It now appends the custom toolkit paths to the end of the existing paths.
 
 # v0.7.2
