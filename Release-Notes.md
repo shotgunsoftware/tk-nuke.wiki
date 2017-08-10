@@ -4,6 +4,11 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v0.8.2
+**2017-Aug-10**
+
+
+
+# v0.8.2
 **2017-Aug-09**
 
 Fixes a crash on close in Nuke 11.
@@ -307,6 +312,8 @@ Minor bug fixes.
 
 # v0.0.1
 Initial release to the App Store.
+
+
 
 
 
