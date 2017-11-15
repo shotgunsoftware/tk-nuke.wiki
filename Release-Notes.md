@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.9.3
+**2017-Nov-15**
+
+Updated icons with proper gamma
+
 # v0.9.2
 **2017-Nov-14**
 
@@ -343,6 +348,8 @@ Minor bug fixes.
 
 # v0.0.1
 Initial release to the App Store.
+
+
 
 
 
