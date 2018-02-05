@@ -20,7 +20,20 @@ file system locations:
 ![Tank Menu](images/favourites.png) 
 </center>
 
-You can add your own shortcuts based on template paths in your current environment with the `favourite_directories` setting. The "Shotgun Current Project" favourite is added automatically for each root defined. You can customize the name with the `project_favourite_name` setting, or disable these favourites by setting the value to an empty string `''`
+You can add your own shortcuts based on template paths in your current environment with the `favourite_directories` setting. The setting expects a list of dictionaries, with each item in the list representing a new favourite directory. Here is an example of the format you would use: (the icon can also be left unspecified by providing "" as the value.)
+
+``` yaml
+  favourite_directories:
+  - display_name: "Shot Publish Path"
+    template_directory: "shot_publish_area_nuke"
+    icon: "icons/custom_publish_icon.png"
+  - display_name: "Shot Work Path"
+    template_directory: "shot_work_area_nuke"
+    icon: "icons/custom_work_icon.png"
+```
+
+The "Shotgun Current Project" favourite is added automatically for each root defined. You can customize the name with the `project_favourite_name` setting, or disable these favourites by setting the value to an empty string `''`
+
 
 
 ***
