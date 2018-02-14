@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.10.0
 **2018-Feb-13**
 
-Support updating of Flame OpenClip publishes when no templates are in use.
+Supports updating of Flame OpenClip publishes when no templates are in use.
 
 *Details:*
 
