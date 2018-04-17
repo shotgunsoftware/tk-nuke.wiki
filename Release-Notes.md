@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.10.2
+**2018-Apr-16**
+
+No longer imports the QWebEngineWidgets submodule from PySide2 on Windows in Nuke 11+.
+
+*Details:*
+
+Importing QtWebEngineWidgets from PySide2 on Windows can cause an unrecoverable deadlock in some cases. Since we do not make use of it in any of the out-of-the-box Toolkit bundles or tk-core, we can safely skip importing that submodule. Any clients that require its use can import it directly from PySide2.
+
 # v0.10.1
 **2018-Apr-12**
 
