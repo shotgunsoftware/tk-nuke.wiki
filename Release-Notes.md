@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.10.3
+**2018-May-03**
+
+Fixed a bug with the publish description for "Submit for Review" plugin. It should now display the correct description, and not cause an error.
+
 # v0.10.2
 **2018-Apr-16**
 
