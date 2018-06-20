@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.11.1
+**2018-Jun-19**
+
+Updates logic around parsing Flame openclip files during publish.
+
+*Details:*
+
+We now use more reliable means of finding the first video track in an openclip file produced by Flame. We also preserve the openclip version number during our update of its contents.
+
 # v0.11.0
 **2018-May-11**
 
