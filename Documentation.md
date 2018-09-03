@@ -4,20 +4,20 @@ It is light weight and straight forward and adds a bunch of new things to Nuke.
 It creates a **Shotgun Menu** in Nuke on which various items are displayed:
 
 <center>
-![Tank Menu](images/menu.png) 
+<img src='images/menu.png' class='drop-shadow'>
 </center>
 
 It creates a **Shotgun Node Menu** in Nuke on which various items are displayed:
 
 <center>
-![Tank Menu](images/nodes_menu.png) 
+<img src='images/nodes_menu.png' class='drop-shadow'>
 </center>
 
 It adds Shotgun shortcuts to the file dialogs which makes it easy to jump to various
 file system locations:
 
 <center>
-![Tank Menu](images/favourites.png) 
+<img src='images/favourites.png' class='drop-shadow'>
 </center>
 
 You can add your own shortcuts based on template paths in your current environment with the `favourite_directories` setting. The setting expects a list of dictionaries, with each item in the list representing a new favourite directory. Here is an example of the format you would use: (the icon can also be left unspecified by providing "" as the value.)
@@ -55,7 +55,7 @@ custom gizmos, you can just drop them into a folder called **gizmos** and the en
 will automatically add that location to the nuke path:
 
 <center>
-![Nuke Gizmos](images/gizmo.png) 
+<img src='images/gizmo.png' class='drop-shadow'>
 </center>
 
 You can then easily access your gizmo via the create node functionality:
