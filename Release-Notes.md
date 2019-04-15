@@ -10,9 +10,9 @@ Context change improvements.
 
 *Details:*
 
-* The automatic context switching callbacks are no longer initialized outside of the engine in the startup code. This means you can now bootstrap the nuke engine without having to call initialize these separately. 
+* The automatic context switching callbacks are no longer initialized outside of the main engine code. This means you can now bootstrap the nuke engine without having to initialize the callbacks separately. 
 
-* The automatic context switching now uses the `engine.context_change` method to switch contexts when an engine is available. This means that the panel app will update its context for example when a user opens or saves a file through Nuke's open menu. 
+* The automatic context switching now uses the `engine.context_change` method to switch contexts when an instantiated engine is available. This means that the panel app will update its context for example when a user opens or saves a file through Nuke's open menu. 
 
 * The engine now respects that different config environments might have different states of true or false for automatic context switching. In other words, you can go from an environment with it set to True to an environment with it set to False or vice versa, and it will behave accordingly.
 
