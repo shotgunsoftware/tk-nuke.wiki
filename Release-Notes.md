@@ -3,6 +3,21 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.12.0
+**2019-Apr-15**
+
+Context change improvements.
+
+*Details:*
+
+* The automatic context switching callbacks are no longer initialized outside of the engine in the startup code. This means you can now bootstrap the nuke engine without having to call initialize these separately. 
+
+* The automatic context switching now uses the `engine.context_change` method to switch contexts when an engine is available. This means that the panel app will update its context for example when a user opens or saves a file through Nuke's open menu. 
+
+* The engine now respects that different config environments might have different states of true or false for automatic context switching. In other words, you can go from an environment with it set to True to an environment with it set to False or vice versa, and it will behave accordingly.
+
+* Standardized the startup and automatic context switching so that they follow the same path regardless of if you are starting up for the first time or spawning a new Nuke instance with automatic context changing.
+
 # v0.11.5
 **2019-Jan-14**
 
