@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.12.2
+**2019-Jul-29**
+
+Fixes an issue introduced in `v0.12.0` where Nuke freezes on startup when launched through Shotgun on Windows.
+
 # v0.12.1
 **2019-Jul-11**
 
