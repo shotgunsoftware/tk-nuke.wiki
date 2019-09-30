@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.12.3
+**2019-Sept-30**
+
+Fixes a bug with the plugin based startup.
+
+*Details:*
+
+Fixes a bug with the plugin based startup, where if you had automatic context switching enabled and you opened a script via the Nuke menu when a script was already open, it would cause a new Nuke instance to start. On the startup of this second Nuke instance the engine would error.
+
 # v0.12.2
 **2019-Jul-29**
 
