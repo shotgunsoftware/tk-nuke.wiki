@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.12.4
+**2019-Nov-01**
+
+Better management of sys.path during engine initialization.
+
+*Details:*
+
+Resolves an issue that caused the last path appended to sys.path during engine initialization to be removed from sys.path once bootstrapping completed. Also removes a redundant addition of the engine's python module to sys.path.
+
 # v0.12.3
 **2019-Sept-30**
 
