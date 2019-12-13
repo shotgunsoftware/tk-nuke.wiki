@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.12.5
+**2019-Dec-13**
+
+Resolves a crash bug tied to panel support in Nuke 12.0, and support for Nuke 12.0 is official!
+
+*Details:*
+
+The one issue found in Nuke 12.0 was a crash bug caused by how we applied styling to panel apps. This caused stability issues for Nuke when showing the shotgunpanel app under certain circumstances. That stability issue has been resolved in this release.
+
 # v0.12.4
 **2019-Nov-01**
 
