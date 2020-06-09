@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.12.7
+**2020-Jun-09**
+
+Nuke startup script updated to be Python 3 compatible.
+
+**Details:**
+
+The Nuke startup script is now Python 3 compatible, which means a Python 2 build of Nuke can be launched via the `tk-multi-launchapp` from a Python 3 interpreter. The Nuke engine its self is still not Python 3 compatible however.
+
 # v0.12.6
 **2020-Mar-25**
 
