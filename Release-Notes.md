@@ -3,6 +3,12 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.12.8
+**2020-Oct-06**
+
+- Fixes an issue where Nuke would lock up when using apps whilst debug logging was enabled.
+- Updates Nuke version to support 12.2.
+
 # v0.12.7
 **2020-Jun-09**
 
