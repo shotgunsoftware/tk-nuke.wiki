@@ -6,8 +6,12 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.12.8
 **2020-Oct-06**
 
-- Fixes an issue where Nuke would lock up when using apps whilst debug logging was enabled.
-- Updates Nuke version to support 12.2.
+Bug fix and version support update.
+
+*Details:*
+
+* Fixes an issue where Nuke would lock up when using apps whilst debug logging was enabled.
+* Updates Nuke version to support 12.2.
 
 # v0.12.7
 **2020-Jun-09**
