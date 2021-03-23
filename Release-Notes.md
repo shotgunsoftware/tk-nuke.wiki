@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.13.0
+**2012-Mar-23**
+
+Adds support for Nuke 13.0v1 and compatibility with Python 3.
+
 # v0.12.11
 **2021-Jan-20**
 
