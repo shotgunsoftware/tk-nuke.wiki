@@ -14,7 +14,7 @@ Replacing shotgunsoftware urls with Autodesk Knowledge Network and ShotGrid Deve
 Rebranded to ShotGrid
 
 # v0.13.0
-**2012-Mar-23**
+**2021-Mar-23**
 
 Adds support for Nuke 13.0v1 and compatibility with Python 3.
 
