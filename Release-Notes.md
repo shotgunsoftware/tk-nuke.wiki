@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.14.3
+**2022-Jan-21**
+
+Updates Nuke version to support 13.1
+
 # v0.14.2
 **2021-Dec-1**
 
