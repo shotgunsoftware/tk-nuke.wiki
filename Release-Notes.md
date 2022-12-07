@@ -7,6 +7,7 @@ questions about a particular release, don't hesitate to contact our support team
 **2022-Dec-7**
 
 Formalizing Python2.6 deprecation.
+
 Fix error with web login.
 
 # v0.14.4
