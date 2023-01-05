@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.14.6
+**2023-Jan-5**
+
+Warn user to restart the DCC when the session got expired
+
 # v0.14.5
 **2022-Dec-7**
 
