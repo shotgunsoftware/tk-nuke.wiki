@@ -7,7 +7,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.14.6
 **2023-July-25**
 
-Introduces the 'allow_keep_context_from_project' engine setting that avoids the ShotGrid menu from being disabled when for example someone opens a file with Nuke's File --> Open, that does not reside in any known project path.
+Introduces the 'allow_keep_context_from_project' engine setting that avoids the ShotGrid menu from being disabled when for example someone opens a file with Nuke's File --> Open, that does not reside in any known project path. Also Updated latest Nuke supported version to v14.0.
 
 
 Fix error with web login.
