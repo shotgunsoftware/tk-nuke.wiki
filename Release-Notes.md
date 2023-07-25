@@ -4,6 +4,13 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 
+# v0.14.6
+**2023-July-25**
+Introduces the 'allow_keep_context_from_project' engine setting that avoids the ShotGrid menu from being disabled when for example someone opens a file with Nuke's File --> Open, that does not reside in any known project path.
+
+
+Fix error with web login.
+
 # v0.14.5
 **2022-Dec-7**
 
