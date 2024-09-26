@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.15.3
+**2024-Sep-26**
+
+Add support to Nuke 15.1
+
 # v0.15.2
 **2024-Sep-09**
 
