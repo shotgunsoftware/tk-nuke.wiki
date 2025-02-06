@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.15.4
 **2025-Feb-06**
 
-Reverts Hiero log level after emitting a log message.
+Reverts Hiero log level after emitting a log message. Thanks to @reformstudios
 
 # v0.15.3
 **2024-Sep-26**
